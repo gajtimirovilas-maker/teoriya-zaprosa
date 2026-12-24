@@ -489,7 +489,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <!-- 3D: маленькое окошко сбоку, по нажатию раскрывается -->
 <div class="wrap d3wrap">
   <div class="d3" id="d3box">
-    <button class="d3-start" id="d3start" type="button" aria-label="Открыть 3D-персонажа"><span class="emo">🧍</span><span><b>3D по одной фотографии</b><small>Живой персонаж: дышит, моргает, ткань двигается от ветра</small><span class="go">▶ Нажмите, чтобы покрутить</span></span></button>
+    <button class="d3-start" id="d3start" type="button" aria-label="Открыть 3D-персонажа"><span class="emo">🧍</span><span><b>3D по одной фотографии</b><small>Живой персонаж: моргает, двигается, одежда реагирует на касание</small><span class="go">▶ Нажмите, чтобы покрутить</span></span></button>
   </div>
 </div>
 
@@ -1045,11 +1045,11 @@ stickyIO.observe(signup); stickyIO.observe(heroBtns);
   const closed = box.innerHTML;
   const open = () => {
     box.classList.add('big');
-    box.innerHTML = '<span class="d3-cap">Весь этот 3D-персонаж сделан по одной фотографии. Крутите, тяните за галстук, внизу меняйте образ</span>'
-      + '<a class="d3-full" href="apps/atelier/" target="_blank" rel="noopener">На весь экран</a>'
+    box.innerHTML = '<span class="d3-cap">Весь этот 3D-персонаж сделан по одной фотографии. Крутите его и тяните за полу пальто или галстук</span>'
+      + '<a class="d3-full" href="apps/avatar/" target="_blank" rel="noopener">На весь экран</a>'
       + '<button class="d3-close" type="button" aria-label="Свернуть">✕</button>';
     const f = document.createElement('iframe');
-    f.src = 'apps/atelier/'; f.title = '3D-персонаж'; f.allow = 'fullscreen';
+    f.src = 'apps/avatar/'; f.title = '3D-персонаж'; f.allow = 'fullscreen';
     box.prepend(f);
     box.querySelector('.d3-close').addEventListener('click', close);
     setTimeout(() => box.scrollIntoView({behavior: 'smooth', block: 'center'}), 350);
